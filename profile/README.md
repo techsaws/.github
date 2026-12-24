@@ -1,8 +1,6 @@
 ![Techsaws Banner](../images/banner.png)
 
-# Techsaws
-
-### We Build. We Brand. We Break Boundaries.
+# Techsaws - We Build. We Brand. We Break Boundaries.
 
 Techsaws is a systems engineering studio focused on AI automation, backend infrastructure, and scalable software systems for modern businesses.
 
